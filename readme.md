@@ -1,6 +1,6 @@
 # SII课程攻略共享计划
 
-SII Course Share Project
+**S**II **C**ourse **S**hare Project
 
 ![logo](assets/SIICSLogo.jpeg)
 
@@ -22,10 +22,10 @@ SII Course Share Project
 可以在命令行中通过github的镜像来快速克隆，预计半小时就可以所有资料下载到本地，然后配合everything等文件检索工具来查找需要的资料。
 
 ```
-git clone --depth=1 https://hub.fastgit.org/tianyilt/ecnu-PGCourseShare.git
+git clone --depth=1 SIICourseShare.git
 ```
 
-如果想在线快速浏览文件,可以访问`https://github1s.com/tianyilt/ecnu-PGCourseShare`, 可以体验在vscode里面看文件的感觉
+如果想在线快速浏览文件,可以访问`https://github1s.com/tianyilt/SIICourseShare`, 可以体验在vscode里面看文件的感觉
 
 
 ## 前言
